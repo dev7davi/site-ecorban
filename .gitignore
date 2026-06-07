@@ -1,0 +1,5 @@
+.DS_Store
+.vscode/
+*.log
+temp_*.css
+assets/videos/*.mov
